@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>باقات أمجاد وأسعاره</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout: sticky nav → split hero (thesis + live device mockup) → trust bar → pricing (dark featured card) → add-ons → work → quote builder → process timeline → FAQ → closing CTA band. Whites with violet; boldness lives in the deep-violet featured card and closing band. */
+  --bg:#f6f4fa;
+  --paper:#ffffff;
+  --ink:#2e2840;
+  --muted:#716b84;
+  --line:#e8e3f1;
+  --violet:#6c55b8;
+  --deep:#3d3360;
+  --soft:#efebf8;
+  --ok:#4f9f87;
+  --gold:#d9b26f;
+  --gold-deep:#9c7535;
+  --gold-soft:#f5ead4;
+  --mint:#5aa992;
+  --mint-soft:#e2f3ed;
+  --mint-deep:#3d8670;
+  --peach:#e59f86;
+  --peach-soft:#fbe9e2;
+  --peach-deep:#b4664b;
+  --sky:#7ea6d6;
+  --sky-soft:#e5eef9;
+  --sky-deep:#4a76ab;
+  --display:"Alexandria","IBM Plex Sans Arabic",Tahoma,sans-serif;
+  --body:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.75}
+a{color:var(--violet)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.3;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:700}
+h3{font-size:1.15rem;font-weight:600}
+.num{font-variant-numeric:tabular-nums}
+:focus-visible{outline:2px solid var(--violet);outline-offset:3px;border-radius:6px}
+svg.i{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--display);font-weight:700;font-size:1.15rem}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--violet);box-shadow:inset 0 -4px 0 var(--gold);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:800}
+.nav ul{list-style:none;display:flex;gap:4px;margin:0 auto 0 0;padding:0}
+.nav ul a{color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:8px;font-weight:500;font-size:.95rem}
+.nav ul a:hover{color:var(--violet);background:var(--soft)}
+@media (max-width:860px){.nav ul{display:none}.nav .btn{margin-inline-start:auto}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:600;cursor:pointer;border-radius:12px;padding:11px 20px;border:1.5px solid var(--violet);background:transparent;color:var(--violet);text-decoration:none;transition:background .2s,transform .2s,box-shadow .2s}
+.btn:hover{background:var(--soft)}
+.btn.solid{background:var(--violet);color:#fff;box-shadow:0 8px 20px rgba(108,85,184,.2)}
+.btn.solid:hover{background:#5d48a6;transform:translateY(-1px)}
+.btn.sm{padding:8px 16px;font-size:.93rem}
+.btn.light{background:#fff;color:var(--deep);border-color:#fff}
+.btn.light:hover{background:var(--soft)}
+.btn.ghost-l{border-color:rgba(255,255,255,.45);color:#fff}
+.btn.ghost-l:hover{background:rgba(255,255,255,.1)}
+
+/* hero */
+.hero{padding:64px 0 40px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-200px -200px auto auto;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,#e6def5 0,rgba(230,222,245,0) 65%);z-index:-1}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 14px 4px 6px;font-size:.88rem;color:var(--muted);font-weight:500}
+@media (max-width:480px){.eyebrow .ey-t{display:none}}
+.eyebrow b{background:var(--gold-soft);color:var(--gold-deep);border-radius:999px;padding:1px 10px;font-weight:600}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:800;line-height:1.2;margin:18px 0 16px;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--violet);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;inset-inline:0;bottom:.08em;height:.22em;background:var(--gold-soft);z-index:-1;border-radius:4px}
+.hero p.lead{font-size:1.12rem;color:var(--muted);max-width:52ch;margin:0}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.creds{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;color:var(--muted);font-size:.92rem}
+.creds span{display:flex;align-items:center;gap:7px}
+.creds svg{color:var(--violet)}
+.hero-art{position:relative;height:380px}
+.hero-art .scaler{position:absolute;top:10px;inset-inline-end:0;width:360px;height:250px;transform:scale(1.42);transform-origin:top left}
+[dir="rtl"] .hero-art .scaler{transform-origin:top left}
+.hero-art .stage{border:1px solid var(--line);border-radius:18px;height:250px}
+.float{position:absolute;z-index:4;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px 12px;box-shadow:0 12px 30px rgba(61,51,96,.12);display:flex;align-items:center;gap:8px;font-size:.88rem;font-weight:600}
+.float svg{color:var(--ok)}
+.f1{top:0;inset-inline-start:0}
+.f2{bottom:6px;inset-inline-start:30px}
+@media (max-width:900px){.hero-art{height:300px}.hero-art .scaler{transform:scale(1.1);inset-inline-end:auto;inset-inline-start:0;transform-origin:top right}}
+@media (max-width:440px){.hero-art{height:250px}.hero-art .scaler{transform:scale(.88)}}
+@media (prefers-reduced-motion:no-preference){
+  .rise{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+  .d1{animation-delay:.08s}.d2{animation-delay:.16s}.d3{animation-delay:.24s}.d4{animation-delay:.34s}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+
+/* trust bar */
+.trust{background:var(--paper);border-block:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+@media (max-width:860px){.trust .wrap{grid-template-columns:repeat(2,1fr)}}
+.t{display:flex;gap:12px;align-items:flex-start;padding:20px 16px;border-inline-start:1px solid var(--line)}
+.t:first-child{border-inline-start:0}
+.t .ico{width:40px;height:40px;border-radius:11px;background:var(--soft);color:var(--violet);display:grid;place-items:center;flex:none}
+.t b{display:block;font-family:var(--display);font-weight:600;font-size:.98rem}
+.t small{color:var(--muted);font-size:.85rem}
+
+section{padding:84px 0 0}
+.head{text-align:center;max-width:640px;margin:0 auto 40px}
+.head .kicker{color:var(--gold-deep);font-weight:600;font-size:.92rem;letter-spacing:.02em}
+.head p{color:var(--muted);margin:10px 0 0}
+
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+@media (max-width:900px){.plans{grid-template-columns:1fr;max-width:460px;margin:0 auto}}
+.plan{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px 26px;display:flex;flex-direction:column;gap:18px;position:relative;box-shadow:0 2px 0 rgba(61,51,96,.02)}
+.plan.hot{background:var(--deep);color:#fff;border-color:var(--deep);box-shadow:0 24px 50px rgba(61,51,96,.28);transform:translateY(-10px)}
+@media (max-width:900px){.plan.hot{transform:none}}
+.plan .badge{position:absolute;top:-13px;inset-inline-start:24px;background:var(--gold);color:#3a2c12;font-size:.8rem;font-weight:700;padding:3px 12px;border-radius:999px}
+.plan .fit{color:var(--muted);font-size:.93rem;margin:4px 0 0}
+.plan.hot .fit,.plan.hot .renew-in{color:#cfc7e6}
+.price{display:flex;align-items:baseline;gap:8px;font-family:var(--display)}
+.price b{font-size:2.9rem;font-weight:800;letter-spacing:-.02em;line-height:1}
+.price span{color:var(--muted);font-weight:500}
+.plan.hot .price span{color:#cfc7e6}
+.plan.hot .price b{color:#ecd3a1}
+.renew-in{font-size:.86rem;color:var(--muted);margin-top:-8px}
+.days{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;background:var(--soft);color:var(--violet);border-radius:999px;padding:3px 12px;font-size:.85rem;font-weight:600}
+.plan.hot .days{background:rgba(255,255,255,.12);color:#fff}
+.plan hr{border:0;border-top:1px solid var(--line);margin:0;width:100%}
+.plan.hot hr{border-color:rgba(255,255,255,.14)}
+ul.feat{list-style:none;margin:0;padding:0;display:grid;gap:10px;flex:1}
+ul.feat li{display:flex;gap:10px;align-items:flex-start;font-size:.96rem;line-height:1.55}
+ul.feat svg{color:var(--mint);margin-top:2px;width:17px;height:17px}
+.plan.hot ul.feat svg{color:#9fdcc8}
+.plan .btn{width:100%}
+.plan.hot .btn{background:#fff;color:var(--deep);border-color:#fff;box-shadow:none}
+.plan.hot .btn:hover{background:var(--soft)}
+.note-line{text-align:center;color:var(--muted);font-size:.92rem;margin:30px 0 0}
+
+/* add-ons */
+.addons-box{margin-top:56px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px}
+.addons-box h3{margin-bottom:6px}
+.addons-box > p{color:var(--muted);margin:0 0 18px;font-size:.95rem}
+.addons{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px}
+.addon{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.addon span{color:var(--violet);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* work */
+.filters{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:-16px 0 28px}
+.filters button{font:inherit;font-size:.92rem;font-weight:500;cursor:pointer;background:var(--paper);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 16px}
+.filters button[aria-pressed="true"]{border-color:var(--violet);color:#fff;background:var(--violet)}
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+@media (min-width:1000px){.works{grid-template-columns:repeat(3,1fr)}}
+.work{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .3s,transform .3s}
+.work:hover{box-shadow:0 20px 44px rgba(61,51,96,.12);transform:translateY(-3px)}
+.work[hidden]{display:none}
+.work .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.work .body p{margin:0;color:var(--muted);font-size:.95rem}
+.work .tag{align-self:flex-start;font-size:.8rem;font-weight:600;color:var(--violet);background:var(--soft);border-radius:999px;padding:2px 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:1px 10px;color:var(--muted)}
+.work .links{margin-top:auto;padding-top:6px;font-size:.88rem;color:var(--muted)}
+
+/* mockups */
+.stage{position:relative;height:250px;background:radial-gradient(circle at 85% 15%,#e6def5 0,transparent 45%),linear-gradient(135deg,#f1edf8,#fbfaff);border-bottom:1px solid var(--line);overflow:hidden}
+.stage .demo-tag{position:absolute;top:10px;inset-inline-end:12px;font-size:.72rem;color:var(--muted);background:rgba(255,255,255,.85);border-radius:999px;padding:1px 8px;z-index:3}
+.win{position:absolute;top:26px;inset-inline-start:20px;width:76%;height:206px;background:#fff;border-radius:10px;box-shadow:0 14px 34px rgba(61,51,96,.2);overflow:hidden;display:flex;flex-direction:column;transition:transform .35s}
+.tb{height:20px;flex:none;background:#f2eff9;display:flex;gap:4px;align-items:center;padding:0 8px}
+.tb i{width:6px;height:6px;border-radius:50%;background:#d6cdec}
+.tb span{margin-inline-start:8px;height:9px;width:46%;background:#fff;border-radius:5px}
+.pg{flex:1;padding:9px 11px;display:flex;flex-direction:column;gap:7px;font-size:9px;line-height:1.45;color:#2e2840;min-height:0}
+.phone{position:absolute;bottom:-14px;inset-inline-end:16px;width:96px;height:188px;background:#2e2840;border-radius:18px;padding:5px;box-shadow:0 14px 30px rgba(46,40,64,.35);z-index:2;transition:transform .35s}
+.phone .sc{background:#fff;border-radius:13px;height:100%;overflow:hidden;padding:9px 7px;display:flex;flex-direction:column;gap:6px;font-size:7.5px;line-height:1.4;color:#2e2840}
+.work:hover .win{transform:translateY(-4px)}
+.work:hover .phone{transform:translateY(-8px)}
+@media (prefers-reduced-motion:reduce){.win,.phone,.work,.btn{transition:none}}
+.ln{height:5px;border-radius:3px;background:#ebe6f5}
+.ln.d{background:#d3c9ec}
+.pill{align-self:flex-start;padding:2px 8px;border-radius:999px;background:#6c55b8;color:#fff;font-size:8px;font-weight:600}
+.row{display:flex;gap:6px;align-items:center}
+.col{display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}
+.dot{width:16px;height:16px;border-radius:50%;flex:none;background:#ebe6f5;display:grid;place-items:center;color:#6c55b8;font-weight:700;font-size:9px}
+.big{font-family:var(--display);font-weight:700;font-size:12px}
+.tile{border:1px solid #eeeaf6;border-radius:7px;padding:6px;display:flex;flex-direction:column;gap:4px;flex:1}
+.ic{width:14px;height:14px;border-radius:4px;background:#efebf8;display:grid;place-items:center;color:#6c55b8;font-size:9px;font-weight:700}
+.dark .pg{background:#3d3360;color:#fff}
+.dark .ln{background:rgba(255,255,255,.18)}
+.opt-m{border:1px solid rgba(255,255,255,.22);border-radius:6px;padding:4px 7px}
+.opt-m.ok{border-color:#6be0b6;background:rgba(107,224,182,.16)}
+.prog{height:4px;border-radius:3px;background:rgba(255,255,255,.18);overflow:hidden}
+.prog b{display:block;height:100%;width:20%;background:#cdc1ee}
+
+.shot-win{position:absolute;top:22px;inset-inline-start:18px;width:78%;height:220px;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 14px 34px rgba(61,51,96,.22);transition:transform .35s}
+.shot-win img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.shot-phone{position:absolute;bottom:-16px;inset-inline-end:14px;width:96px;height:196px;background:#1b1530;border-radius:18px;padding:5px;box-shadow:0 14px 30px rgba(31,19,64,.35);z-index:2;transition:transform .35s}
+.shot-phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:13px;display:block}
+.work:hover .shot-win{transform:translateY(-4px)}
+.work:hover .shot-phone{transform:translateY(-8px)}
+/* builder */
+.builder{display:grid;grid-template-columns:1.35fr 1fr;gap:24px;align-items:start}
+@media (max-width:860px){.builder{grid-template-columns:1fr}}
+fieldset{border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:0 0 16px;background:var(--paper)}
+legend{font-family:var(--display);font-weight:600;padding:0 8px}
+.pick{display:flex;align-items:center;gap:12px;padding:11px 4px;border-bottom:1px solid var(--line)}
+.pick:last-child{border-bottom:0}
+.pick input[type=radio],.pick input[type=checkbox]{accent-color:var(--violet);width:19px;height:19px;flex:none}
+.pick label{flex:1;cursor:pointer}
+.pick .p{color:var(--violet);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pick.off{opacity:.45}
+.qty{width:62px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:2px 6px}
+.summary{position:sticky;top:84px;background:var(--deep);color:#fff;border-radius:20px;padding:26px;display:grid;gap:14px;box-shadow:0 24px 50px rgba(61,51,96,.25)}
+.lines{display:grid;gap:6px;font-size:.95rem;max-height:240px;overflow:auto}
+.lines div{display:flex;justify-content:space-between;gap:10px}
+.lines .empty{color:#cfc7e6}
+.tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid rgba(255,255,255,.16);padding-top:14px}
+.tot b{font-family:var(--display);font-size:2rem;font-weight:800;color:#ecd3a1}
+.sub{display:flex;justify-content:space-between;color:#cfc7e6;font-size:.93rem}
+.actions{display:grid;gap:8px;margin-top:4px}
+.note{font-size:.85rem;color:#cfc7e6;margin:0}
+.toast{font-size:.9rem;color:#9ff0d2;min-height:1.4em}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative}
+.steps::before{content:"";position:absolute;top:22px;inset-inline:12%;border-top:2px dashed var(--line);z-index:0}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}.steps::before{display:none}}
+@media (max-width:480px){.steps{grid-template-columns:1fr}}
+.step{text-align:center;position:relative;z-index:1}
+.step .n{width:46px;height:46px;border-radius:50%;background:var(--violet);color:#fff;display:grid;place-items:center;margin:0 auto 12px;font-family:var(--display);font-weight:700;box-shadow:0 0 0 6px var(--bg)}
+.step p{margin:4px auto 0;color:var(--muted);font-size:.94rem;max-width:26ch}
+
+/* faq */
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:10px 30px}
+@media (max-width:760px){.faq{grid-template-columns:1fr}}
+.faq div{padding:18px 0;border-bottom:1px solid var(--line)}
+.faq h3{font-size:1.02rem}
+.faq p{margin:6px 0 0;color:var(--muted);font-size:.95rem}
+
+/* closing */
+.closing{margin-top:84px;background:var(--deep);color:#fff;border-radius:28px;padding:52px 40px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;position:relative;overflow:hidden}
+.closing::after{content:"";position:absolute;inset:auto -120px -160px auto;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(170,150,225,.3),rgba(170,150,225,0) 70%)}
+.closing h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+.closing p{color:#cfc7e6;margin:8px 0 0}
+.closing .cta-row{margin:0;position:relative;z-index:1}
+/* extra accents */
+.t:nth-child(1) .ico{background:var(--mint-soft);color:var(--mint-deep)}
+.t:nth-child(2) .ico{background:var(--gold-soft);color:var(--gold-deep)}
+.t:nth-child(3) .ico{background:var(--peach-soft);color:var(--peach-deep)}
+.t:nth-child(4) .ico{background:var(--sky-soft);color:var(--sky-deep)}
+.plan.c-mint{border-top:5px solid var(--mint)}
+.plan.c-mint .days{background:var(--mint-soft);color:var(--mint-deep)}
+.plan.c-peach{border-top:5px solid var(--peach)}
+.plan.c-peach .days{background:var(--peach-soft);color:var(--peach-deep)}
+.plan.c-peach ul.feat svg{color:var(--peach)}
+.work[data-f="web"] .tag{background:var(--sky-soft);color:var(--sky-deep)}
+.work[data-f="edu"] .tag{background:var(--mint-soft);color:var(--mint-deep)}
+.work[data-f="social"] .tag{background:var(--peach-soft);color:var(--peach-deep)}
+.step:nth-child(1) .n{background:var(--violet)}
+.step:nth-child(2) .n{background:var(--mint)}
+.step:nth-child(3) .n{background:var(--gold)}
+.step:nth-child(4) .n{background:var(--peach)}
+.addon:nth-child(4n+1) span{color:var(--violet)}
+.addon:nth-child(4n+2) span{color:var(--mint-deep)}
+.addon:nth-child(4n+3) span{color:var(--sky-deep)}
+.addon:nth-child(4n+4) span{color:var(--peach-deep)}
+.float.f1 svg{color:var(--mint-deep)}
+.float.f2 svg{color:var(--peach-deep)}
+footer{padding:36px 0 44px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20 12 12 20l-8-8V4h8z"/><circle cx="8.5" cy="8.5" r="1.5"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.6A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m9 14-2 7 5-3 5 3-2-7"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4 3 7.5 7 9 4-1.5 7-5 7-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+</svg>
+
+<nav class="nav" aria-label="القائمة الرئيسية">
+  <div class="wrap">
+    <a class="logo" href="#top"><i>أ</i>أمجاد</a>
+    <ul>
+      <li><a href="#plans">الباقات</a></li>
+      <li><a href="#work">أعمالي</a></li>
+      <li><a href="#quote">احسب عرضك</a></li>
+      <li><a href="#faq">أسئلة شائعة</a></li>
+    </ul>
+    <a class="btn solid sm wa-link" href="#"><svg class="i"><use href="#i-chat"/></svg>تواصل واتساب</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rise"><b>متاح لمشاريع جديدة</b><span class="ey-t">مصمم ومطوّر مواقع في السعودية</span></span>
+      <h1 class="rise d1">موقعك يشتغل عنك، <em>وسعره واضح</em> من أول رسالة.</h1>
+      <p class="lead rise d2">أصمم مواقع للشركات والعيادات والمشاريع الصغيرة: سريعة على الجوال، وتوصل العميل لك بضغطة واتساب. الدومين والاستضافة سنة كاملة، ومدة التسليم مكتوبة في العقد.</p>
+      <div class="cta-row rise d3">
+        <a class="btn solid" href="#plans">شوف الباقات والأسعار</a>
+        <a class="btn wa-link" href="#"><svg class="i"><use href="#i-chat"/></svg>اسألني على واتساب</a>
+      </div>
+      <div class="creds rise d4">
+        <span><svg class="i"><use href="#i-code"/></svg>خبرة مطوّر وقائد فريق تقني</span>
+      </div>
+    </div>
+    <div class="hero-art rise d2" aria-hidden="true">
+      <div class="scaler"><div class="stage" id="heroStage"></div></div>
+      <div class="float f1"><svg class="i"><use href="#i-shield"/></svg>SSL وحماية مفعّلة</div>
+      <div class="float f2"><svg class="i"><use href="#i-clock"/></svg>التسليم خلال 7 أيام</div>
+    </div>
+  </div>
+</header>
+
+<div class="trust">
+  <div class="wrap">
+    <div class="t"><span class="ico"><svg class="i"><use href="#i-globe"/></svg></span><div><b>دومين واستضافة سنة</b><small>مع شهادة SSL في كل الباقات</small></div></div>
+    <div class="t"><span class="ico"><svg class="i"><use href="#i-clock"/></svg></span><div><b>تسليم من 7 أيام</b><small>المدة مكتوبة في كل باقة</small></div></div>
+    <div class="t"><span class="ico"><svg class="i"><use href="#i-tag"/></svg></span><div><b>تجديد معلن 599 ريال</b><small>بدون مفاجآت بعد السنة الأولى</small></div></div>
+    <div class="t"><span class="ico"><svg class="i"><use href="#i-key"/></svg></span><div><b>الموقع ملكك</b><small>الدومين باسمك والملفات لك</small></div></div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<section id="plans" aria-labelledby="plans-h">
+  <div class="head">
+    <div class="kicker">الباقات</div>
+    <h2 id="plans-h">اختر الباقة اللي تناسب نشاطك</h2>
+    <p>كل الباقات متجاوبة مع الجوال، وفيها لوحة تحكم وربط واتساب وتهيئة أساسية لمحركات البحث.</p>
+  </div>
+  <div class="plans" id="siteCards"></div>
+  <p class="note-line num">التجديد بعد السنة الأولى 599 ريال سنويًا، ويشمل الاستضافة والدومين وSSL والنسخ الاحتياطي.</p>
+
+  <div class="addons-box">
+    <h3>إضافات حسب احتياجك</h3>
+    <p>تقدر تضيفها لأي باقة من حاسبة العرض تحت.</p>
+    <div class="addons" id="addonList"></div>
+  </div>
+</section>
+
+<section id="work" aria-labelledby="work-h">
+  <div class="head">
+    <div class="kicker">أعمالي</div>
+    <h2 id="work-h">مشاريع اشتغلت عليها بنفسي</h2>
+    <p>مواقع حقيقية لعملاء ومشاريع، من الفكرة إلى التشغيل.</p>
+  </div>
+  <div class="filters" role="group" aria-label="تصفية الأعمال" hidden>
+    <button type="button" data-f="all" aria-pressed="true">الكل</button>
+    <button type="button" data-f="web" aria-pressed="false">مواقع</button>
+  </div>
+  <div class="works" id="workGrid"></div>
+</section>
+
+<section id="quote" aria-labelledby="quote-h">
+  <div class="head">
+    <div class="kicker">عرض السعر</div>
+    <h2 id="quote-h">احسب عرض سعرك في دقيقة</h2>
+    <p>اختر الباقة والإضافات، ويوصلني العرض جاهز على واتساب.</p>
+  </div>
+  <div class="builder">
+    <div>
+      <fieldset><legend>باقة الموقع</legend><div id="pickSite"></div></fieldset>
+      <fieldset><legend>الإضافات</legend><div id="pickAdd"></div></fieldset>
+    </div>
+    <aside class="summary" aria-live="polite">
+      <h3>ملخص العرض</h3>
+      <div class="lines num" id="lines"></div>
+      <div class="tot"><span>المبلغ مرة واحدة</span><b class="num" id="total">0 ريال</b></div>
+      <div class="sub num"><span>شهريًا</span><span id="monthly">0 ريال</span></div>
+      <div class="sub num"><span>التجديد السنوي من السنة الثانية</span><span id="yearly">0 ريال</span></div>
+      <div class="sub num"><span>الدفعة الأولى (50%)</span><span id="deposit">0 ريال</span></div>
+      <div class="actions">
+        <a class="btn light" id="waBtn" href="#"><svg class="i"><use href="#i-chat"/></svg>أرسل العرض على واتساب</a>
+        <button class="btn ghost-l" id="copyBtn" type="button">انسخ نص العرض</button>
+      </div>
+      <div class="toast" id="toast"></div>
+      <p class="note num" id="waNote"></p>
+    </aside>
+  </div>
+</section>
+
+<section aria-labelledby="how-h">
+  <div class="head">
+    <div class="kicker">طريقة العمل</div>
+    <h2 id="how-h">أربع خطوات من أول رسالة إلى موقعك</h2>
+  </div>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h3>نتفق على الاحتياج</h3><p>مكالمة قصيرة، وتوصلك قائمة بالصفحات المطلوبة.</p></div>
+    <div class="step"><div class="n">2</div><h3>عرض مكتوب ودفعة أولى</h3><p>السعر والمدة مكتوبة، وتدفع 50% للبدء.</p></div>
+    <div class="step"><div class="n">3</div><h3>تصميم ومراجعة</h3><p>تشوف النسخة الأولى، ولك جولتان تعديل مجانًا.</p></div>
+    <div class="step"><div class="n">4</div><h3>تسليم وتدريب</h3><p>تدفع الباقي، ويُسلَّم لك الموقع وطريقة التعديل.</p></div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-h">
+  <div class="head">
+    <div class="kicker">أسئلة شائعة</div>
+    <h2 id="faq-h">قبل ما تسأل</h2>
+  </div>
+  <div class="faq">
+    <div><h3>من يملك الموقع؟</h3><p>أنت. الدومين يُسجَّل باسمك، والملفات وبيانات الدخول تُسلَّم لك.</p></div>
+    <div><h3>ماذا يحدث بعد السنة الأولى؟</h3><p>تجدد الاستضافة والدومين بـ599 ريال سنويًا، أو تنقل الموقع لأي استضافة وأساعدك في النقل.</p></div>
+    <div><h3>هل أقدر أعدل المحتوى بنفسي؟</h3><p>نعم. كل الباقات فيها لوحة تحكم وفيديو يشرح التعديل خطوة بخطوة. وإذا تبيني أتولى التحديث، فيه اشتراك صيانة شهري.</p></div>
+    <div><h3>كم جولة تعديل؟</h3><p>جولتان مجانًا في كل باقة. التعديلات الكبيرة بعد التسليم تُسعَّر حسب حجمها.</p></div>
+  </div>
+</section>
+
+<div class="closing">
+  <div>
+    <h2>جاهز نبدأ موقعك؟</h2>
+    <p>أرسل لي نوع نشاطك، وأرد عليك بعرض مكتوب خلال يوم.</p>
+  </div>
+  <div class="cta-row">
+    <a class="btn light wa-link" href="#"><svg class="i"><use href="#i-chat"/></svg>تواصل واتساب</a>
+    <a class="btn ghost-l" href="#quote">احسب عرضك</a>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>أمجاد · تصميم وتطوير مواقع</span>
+    <span id="footContact"></span>
+  </div>
+</footer>
+
+<script>
+/* رقم واتساب بصيغة دولية بدون + أو أصفار */
+const WHATSAPP = "966568304874";
+
+const SITES = [
+  {id:"s1", c:"mint", name:"باقة انطلاقة", price:2900, days:"تسليم 7 أيام", fit:"لمشروع يبدأ أو نشاط فردي",
+   feat:["5 صفحات","عربي + إنجليزي","دومين + استضافة + SSL لسنة","لوحة تحكم مع فيديو تدريب","بريد رسمي واحد باسم الموقع","ربط واتساب وخرائط Google ونموذج تواصل","تهيئة أساسية لمحركات البحث"]},
+  {id:"s2", name:"باقة أعمال", price:3900, days:"تسليم 12 يومًا", fit:"للشركات والعيادات", hot:true,
+   feat:["10 صفحات","عربي + إنجليزي","دومين + استضافة + SSL لسنة","لوحة تحكم مع فيديو تدريب","3 إيميلات رسمية","معرض أعمال ونموذج طلب عرض سعر","صفحات سياسة الخصوصية والشروط","ربط Google Analytics و Search Console","دعم فني 3 أشهر"]},
+  {id:"s3", c:"peach", name:"باقة احترافية", price:6900, days:"تسليم 20 يومًا", fit:"لمن يريد موقعًا متكاملًا يديره بنفسه",
+   feat:["صفحات بلا حد","عربي + إنجليزي","نظام حجز مواعيد","بوابة دفع (مدى و Apple Pay)","لوحة تحكم متقدمة مع تدريب مباشر","5 إيميلات رسمية","مدونة وصفحات أخبار","تحسين سرعة التحميل","دعم فني 6 أشهر"]}
+];
+const SITE_RENEW = 599;
+
+const ADDONS = [
+  {id:"a1", name:"صفحة إضافية", price:250, qty:true},
+  {id:"a2", name:"لغة ثالثة", price:700},
+  {id:"a3", name:"نظام حجز مواعيد", price:1200},
+  {id:"a4", name:"بوابة دفع (مدى و Apple Pay)", price:1500},
+  {id:"a5", name:"متجر مصغّر حتى 30 منتجًا", price:2900},
+  {id:"a6", name:"شعار وهوية مبسطة", price:900},
+  {id:"a7", name:"كتابة محتوى الموقع", price:800},
+  {id:"a9", name:"صيانة وتحديث شهري", price:350, monthly:true},
+  {id:"a10", name:"إدارة حسابات التواصل", price:1200, monthly:true}
+];
+
+const MOCKS = {
+  medical: `
+    <div class="win"><div class="tb"><i></i><i></i><i></i><span></span></div>
+      <div class="pg">
+        <div class="row"><span class="dot">+</span><b>عيادتك</b><span style="flex:1"></span><span class="ln" style="width:22px"></span><span class="ln" style="width:22px"></span><span class="ln" style="width:22px"></span><span class="pill">احجز</span></div>
+        <div class="row" style="gap:10px;align-items:stretch">
+          <div class="col" style="justify-content:center"><span class="big">رعاية قريبة منك</span><span class="ln" style="width:90%"></span><span class="ln" style="width:70%"></span><span class="pill" style="margin-top:3px">احجز موعدك</span></div>
+          <div style="width:38%;border-radius:8px;background:linear-gradient(135deg,#9584cf,#6c55b8);display:grid;place-items:center;color:#fff;font-size:26px;font-weight:700">+</div>
+        </div>
+        <div class="row" style="align-items:stretch">
+          <div class="tile"><span class="ic">أ</span><b>الأسنان</b><span class="ln"></span></div>
+          <div class="tile"><span class="ic">ج</span><b>الجلدية</b><span class="ln"></span></div>
+          <div class="tile"><span class="ic">ب</span><b>الباطنة</b><span class="ln"></span></div>
+        </div>
+      </div></div>
+    <div class="phone"><div class="sc">
+      <div style="background:#6c55b8;color:#fff;border-radius:7px;padding:6px;font-weight:700">احجز موعد</div>
+      <div class="row"><span class="dot">د</span><div class="col"><span class="ln d" style="width:80%"></span><span class="ln" style="width:55%"></span></div></div>
+      <div class="row"><span class="dot">د</span><div class="col"><span class="ln d" style="width:70%"></span><span class="ln" style="width:50%"></span></div></div>
+      <div class="row"><span class="dot">د</span><div class="col"><span class="ln d" style="width:75%"></span><span class="ln" style="width:45%"></span></div></div>
+      <span class="pill" style="align-self:stretch;text-align:center;margin-top:auto">تواصل واتساب</span>
+    </div></div>`,
+  quiz: `
+    <div class="win dark"><div class="tb"><i></i><i></i><i></i><span></span></div>
+      <div class="pg">
+        <div class="row"><span style="opacity:.8">سؤال 4 من 20</span><span style="flex:1"></span><span class="pill" style="background:#cdc1ee;color:#3d3360">85%</span></div>
+        <div class="prog"><b></b></div>
+        <span class="big">ما مبدأ عمل المكدس Stack؟</span>
+        <div class="opt-m">أول داخل أول خارج</div>
+        <div class="opt-m ok">آخر داخل أول خارج ✓</div>
+        <div class="opt-m">حسب الأولوية</div>
+        <span style="opacity:.75">مثل كومة الصحون: تأخذ اللي فوق أول.</span>
+      </div></div>
+    <div class="phone"><div class="sc" style="background:#f4f1fa">
+      <span style="color:#716b84">بطاقة 12 من 60</span>
+      <div style="flex:1;border-radius:9px;background:linear-gradient(160deg,#9584cf,#55468f);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:5px;padding:6px">
+        <b style="font-size:9px">الصيغة الطبيعية الأولى</b><span style="opacity:.8">اضغط للقلب</span></div>
+      <div class="row" style="justify-content:center"><span class="pill" style="background:#ebe6f5;color:#55468f">صعبة</span><span class="pill">حفظتها</span></div>
+    </div></div>`,
+  jobs: `
+    <div class="win"><div class="tb"><i></i><i></i><i></i><span></span></div>
+      <div class="pg" style="padding:0;gap:0">
+        <div style="height:40px;flex:none;background:linear-gradient(120deg,#55468f,#9584cf)"></div>
+        <div class="row" style="padding:0 11px;margin-top:-13px">
+          <span class="dot" style="width:30px;height:30px;font-size:14px;background:#fff;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.15)">و</span>
+          <div class="col" style="margin-top:12px"><b>وظايف جيزان</b><span style="color:#716b84">فرص عمل في منطقة جازان</span></div>
+        </div>
+        <div class="row" style="padding:8px 11px;align-items:stretch;flex:1">
+          <div class="tile" style="background:#6c55b8;color:#fff;border:0"><b>وظيفة شاغرة</b><span class="ln" style="background:rgba(255,255,255,.35)"></span><span class="ln" style="background:rgba(255,255,255,.35);width:60%"></span></div>
+          <div class="tile" style="background:#efebf8;border:0"><b>مطلوب محاسب</b><span class="ln d"></span><span class="ln d" style="width:60%"></span></div>
+          <div class="tile" style="background:#55468f;color:#fff;border:0"><b>تدريب منتهي بالتوظيف</b><span class="ln" style="background:rgba(255,255,255,.35)"></span></div>
+        </div>
+      </div></div>
+    <div class="phone"><div class="sc">
+      <div class="row"><span class="dot">و</span><b>وظايف جيزان</b></div>
+      <div style="border-radius:8px;background:linear-gradient(160deg,#9584cf,#6c55b8);color:#fff;padding:7px;display:flex;flex-direction:column;gap:4px;flex:1">
+        <b style="font-size:9px">وظيفة شاغرة</b><span>جازان · دوام كامل</span><span class="ln" style="background:rgba(255,255,255,.35)"></span><span class="ln" style="background:rgba(255,255,255,.35);width:70%"></span></div>
+      <span class="pill" style="align-self:stretch;text-align:center">قدّم الآن</span>
+    </div></div>`
+};
+
+MOCKS.coffee = `
+    <div class="win"><div class="tb"><i></i><i></i><i></i><span></span></div>
+      <div class="pg" style="background:#f7f1ea;color:#3b2a1e">
+        <div class="row"><span class="dot" style="background:#6b4a32;color:#fff">م</span><b>محماس</b><span style="flex:1"></span><span class="ln" style="width:20px;background:#dccbbd"></span><span class="ln" style="width:20px;background:#dccbbd"></span><span class="pill" style="background:#6b4a32">اطلب</span></div>
+        <div class="row" style="gap:10px;align-items:stretch">
+          <div class="col" style="justify-content:center"><span class="big">قهوة مختصة محمصة طازجة</span><span class="ln" style="width:85%;background:#dccbbd"></span><span class="ln" style="width:60%;background:#dccbbd"></span><span class="pill" style="background:#6b4a32;margin-top:3px">تصفح المحامص</span></div>
+          <div style="width:38%;border-radius:8px;background:linear-gradient(135deg,#8a6244,#4b3222);display:grid;place-items:center;color:#f7f1ea;font-size:22px;font-weight:700">☕</div>
+        </div>
+        <div class="row" style="align-items:stretch">
+          <div class="tile" style="border-color:#e6d9cc"><b>إثيوبي</b><span style="color:#8a6244">65 ريال</span></div>
+          <div class="tile" style="border-color:#e6d9cc"><b>كولومبي</b><span style="color:#8a6244">58 ريال</span></div>
+          <div class="tile" style="border-color:#e6d9cc"><b>يمني</b><span style="color:#8a6244">90 ريال</span></div>
+        </div>
+      </div></div>
+    <div class="phone" style="background:#3b2a1e"><div class="sc" style="background:#f7f1ea;color:#3b2a1e">
+      <b style="font-size:9px">محماس</b>
+      <div style="border-radius:8px;background:linear-gradient(160deg,#8a6244,#4b3222);height:48px"></div>
+      <div class="row"><div class="col"><b>إثيوبي يرقاشيف</b><span style="color:#8a6244">65 ريال · 250 جم</span></div><span class="pill" style="background:#6b4a32">+</span></div>
+      <div class="row"><div class="col"><b>كولومبي</b><span style="color:#8a6244">58 ريال · 250 جم</span></div><span class="pill" style="background:#6b4a32">+</span></div>
+      <span class="pill" style="align-self:stretch;text-align:center;margin-top:auto;background:#6b4a32">اطلب عبر واتساب</span>
+    </div></div>`;
+MOCKS.menu = `
+    <div class="win"><div class="tb"><i></i><i></i><i></i><span></span></div>
+      <div class="pg" style="background:#fff8f3;color:#3a2a22">
+        <div class="row"><span class="dot" style="background:#c8553d;color:#fff">ف</span><b>فورنو</b><span style="flex:1"></span><span class="pill" style="background:#efe3da;color:#3a2a22">بيتزا</span><span class="pill" style="background:#c8553d">باستا</span><span class="pill" style="background:#efe3da;color:#3a2a22">حلى</span></div>
+        <div class="row" style="align-items:stretch">
+          <div class="tile" style="border-color:#f0e2d8"><div style="height:26px;border-radius:5px;background:linear-gradient(135deg,#e8a06b,#c8553d)"></div><b>مارغريتا</b><span style="color:#c8553d">42 ريال</span></div>
+          <div class="tile" style="border-color:#f0e2d8"><div style="height:26px;border-radius:5px;background:linear-gradient(135deg,#f2c27b,#d9823b)"></div><b>بيبروني</b><span style="color:#c8553d">55 ريال</span></div>
+          <div class="tile" style="border-color:#f0e2d8"><div style="height:26px;border-radius:5px;background:linear-gradient(135deg,#f6d5b0,#e59f86)"></div><b>فطر وجبن</b><span style="color:#c8553d">49 ريال</span></div>
+        </div>
+        <div class="row" style="align-items:stretch">
+          <div class="tile" style="border-color:#f0e2d8"><b>ألفريدو</b><span class="ln" style="background:#f0e2d8"></span><span style="color:#c8553d">46 ريال</span></div>
+          <div class="tile" style="border-color:#f0e2d8"><b>بولونيز</b><span class="ln" style="background:#f0e2d8"></span><span style="color:#c8553d">52 ريال</span></div>
+        </div>
+      </div></div>
+    <div class="phone" style="background:#3a2a22"><div class="sc" style="background:#fff8f3;color:#3a2a22">
+      <div class="row"><b style="font-size:9px">منيو فورنو</b><span style="flex:1"></span><span style="color:#c8553d">QR</span></div>
+      <div class="row"><span class="pill" style="background:#c8553d">بيتزا</span><span class="pill" style="background:#efe3da;color:#3a2a22">باستا</span></div>
+      <div class="row"><div style="width:26px;height:26px;border-radius:6px;background:linear-gradient(135deg,#e8a06b,#c8553d)"></div><div class="col"><b>مارغريتا</b><span style="color:#c8553d">42 ريال</span></div></div>
+      <div class="row"><div style="width:26px;height:26px;border-radius:6px;background:linear-gradient(135deg,#f2c27b,#d9823b)"></div><div class="col"><b>بيبروني</b><span style="color:#c8553d">55 ريال</span></div></div>
+      <span class="pill" style="align-self:stretch;text-align:center;margin-top:auto;background:#c8553d">اطلب الآن</span>
+    </div></div>`;
+MOCKS.parts = `
+    <div class="win dark"><div class="tb" style="background:#1c2330"><i style="background:#3a4556"></i><i style="background:#3a4556"></i><i style="background:#3a4556"></i><span style="background:#2a3444"></span></div>
+      <div class="pg" style="background:#121926;color:#e8edf5">
+        <div class="row"><span class="dot" style="background:#f0a020;color:#121926">⚙</span><b>ترس</b><span style="flex:1"></span><span class="ln" style="width:20px"></span><span class="ln" style="width:20px"></span><span class="pill" style="background:#f0a020;color:#121926">اتصل</span></div>
+        <div style="border:1px solid #2a3444;border-radius:6px;padding:4px 7px;display:flex;gap:6px;align-items:center;color:#8e9bb0"><span>ابحث برقم القطعة أو موديل السيارة</span><span style="flex:1"></span><span style="color:#f0a020">بحث</span></div>
+        <div class="row" style="align-items:stretch">
+          <div class="tile" style="border-color:#2a3444;background:#1c2330"><b>فلاتر</b><span class="ln"></span></div>
+          <div class="tile" style="border-color:#2a3444;background:#1c2330"><b>فرامل</b><span class="ln"></span></div>
+          <div class="tile" style="border-color:#2a3444;background:#1c2330"><b>إطارات</b><span class="ln"></span></div>
+          <div class="tile" style="border-color:#2a3444;background:#1c2330"><b>زيوت</b><span class="ln"></span></div>
+        </div>
+        <div class="row"><span style="color:#8e9bb0">أصلي ووكالة · توصيل داخل جازان</span><span style="flex:1"></span><span style="color:#f0a020;font-weight:700">متوفر ✓</span></div>
+      </div></div>
+    <div class="phone" style="background:#0d1320"><div class="sc" style="background:#121926;color:#e8edf5">
+      <div class="row"><span class="dot" style="background:#f0a020;color:#121926">⚙</span><b>ترس</b></div>
+      <div style="border:1px solid #2a3444;border-radius:6px;padding:3px 6px;color:#8e9bb0">رقم القطعة...</div>
+      <div class="row"><div class="col"><b>فلتر زيت</b><span style="color:#8e9bb0">تويوتا كامري 2020</span></div><span style="color:#f0a020">45</span></div>
+      <div class="row"><div class="col"><b>فحمات فرامل</b><span style="color:#8e9bb0">هيونداي سوناتا</span></div><span style="color:#f0a020">180</span></div>
+      <span class="pill" style="align-self:stretch;text-align:center;margin-top:auto;background:#f0a020;color:#121926">اطلب عبر واتساب</span>
+    </div></div>`;
+const WORKS = [
+  {f:"web", tag:"موقع طبي", title:"مجمع علي خمج الطبي", mock:"medical", live:true,
+   desc:"موقع مجمع طبي معتمد في جازان: التخصصات، والأطباء، وفحص العمالة، وطلب الإجازة المرضية إلكترونيًا، بالعربي والإنجليزي.",
+   chips:["عربي + إنجليزي","نماذج إلكترونية","واتساب وخرائط"], link:"https://akcinfo.com/", linkText:"زيارة الموقع"},
+  {f:"web", tag:"قهوة مختصة", title:"محماس للقهوة المختصة", mock:"coffee", live:true, img:"shots/coffee",
+   desc:"موقع لمحمصة قهوة يعرض أنواع البن وأسعارها، والطلب مباشرة عبر واتساب.",
+   chips:["عرض منتجات","طلب واتساب","متجاوب مع الجوال"], link:"https://claude.ai/artifact/Y6RbiwyfPJCUmz9iNaVigH", linkText:"شاهد الموقع"},
+  {f:"web", tag:"مطعم", title:"منيو فورنو", mock:"menu", live:true, img:"shots/menu",
+   desc:"منيو إلكتروني لمطعم يُفتح بمسح QR من الطاولة، مقسّم حسب الأصناف مع الأسعار.",
+   chips:["منيو QR","أقسام وأسعار","بدون تطبيق"], link:"https://claude.ai/artifact/FESaBcePUnpiB47o2QoEsD", linkText:"شاهد المنيو"},
+  {f:"web", tag:"قطع غيار", title:"ترس لقطع الغيار", mock:"parts", live:true, img:"shots/parts",
+   desc:"موقع لمحل قطع غيار سيارات مع بحث برقم القطعة أو موديل السيارة، وطلب عبر واتساب.",
+   chips:["بحث عن قطعة","أقسام","طلب واتساب"], link:"https://claude.ai/artifact/A66ddGSkA4YGUUPmiGjp6s", linkText:"شاهد الموقع"}
+];
+
+
+const fmt = n => n.toLocaleString("en-US") + " ريال";
+const $ = id => document.getElementById(id);
+const ico = n => `<svg class="i"><use href="#i-${n}"/></svg>`;
+
+$("heroStage").innerHTML = MOCKS.medical;
+
+SITES.forEach(p => {
+  const el = document.createElement("article");
+  el.className = "plan" + (p.hot ? " hot" : "") + (p.c ? " c-" + p.c : "");
+  el.innerHTML =
+    (p.hot ? '<span class="badge">الأكثر طلبًا</span>' : "") +
+    `<div><h3>${p.name}</h3><p class="fit">${p.fit}</p></div>
+     <div class="price num"><b>${p.price.toLocaleString("en-US")}</b><span>ريال</span></div>
+     <div class="renew-in num">ثم ${SITE_RENEW} ريال سنويًا للتجديد</div>
+     <span class="days">${ico("clock")}${p.days}</span>
+     <hr>
+     <ul class="feat">${p.feat.map(f => `<li>${ico("check")}<span>${f}</span></li>`).join("")}</ul>
+     <button class="btn ${p.hot ? "" : "solid"}" type="button" data-add="${p.id}">اختر هذه الباقة</button>`;
+  $("siteCards").appendChild(el);
+});
+ADDONS.forEach(a => {
+  const d = document.createElement("div");
+  d.className = "addon";
+  d.innerHTML = `<b style="font-weight:500">${a.name}</b><span>${a.price.toLocaleString("en-US")} ريال${a.monthly ? " / شهر" : ""}</span>`;
+  $("addonList").appendChild(d);
+});
+
+WORKS.forEach(w => {
+  const el = document.createElement("article");
+  el.className = "work"; el.dataset.f = w.f;
+  el.innerHTML = `
+    <div class="stage" aria-hidden="true"><span class="demo-tag">${w.live ? "مشروع حقيقي" : "شكل توضيحي"}</span>${w.img ? `<div class="shot-win"><img src="${w.img}-d.jpg" alt=""></div><div class="shot-phone"><img src="${w.img}-m.jpg" alt=""></div>` : MOCKS[w.mock]}</div>
+    <div class="body">
+      <span class="tag">${w.tag}</span>
+      <h3>${w.title}</h3>
+      <p>${w.desc}</p>
+      <div class="chips">${w.chips.map(c => `<span class="chip">${c}</span>`).join("")}</div>
+      <div class="links">${w.link ? `<a class="btn sm" href="${w.link}">${w.linkText}</a>` : "الرابط عند الطلب"}</div>
+    </div>`;
+  $("workGrid").appendChild(el);
+});
+document.querySelectorAll(".filters button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".filters button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  document.querySelectorAll(".work").forEach(c => c.hidden = !(b.dataset.f === "all" || c.dataset.f === b.dataset.f));
+}));
+
+/* builder */
+function pickRow(container, type, name, id, label, price, extra){
+  const row = document.createElement("div");
+  row.className = "pick"; row.id = "row-" + id;
+  row.innerHTML = `<input type="${type}" name="${name}" id="in-${id}" value="${id}">
+    <label for="in-${id}">${label}</label>${extra || ""}<span class="p">${price}</span>`;
+  container.appendChild(row);
+}
+pickRow($("pickSite"), "radio", "site", "none", "بدون باقة (إضافات فقط)", "");
+SITES.forEach(p => pickRow($("pickSite"), "radio", "site", p.id, p.name, fmt(p.price)));
+$("in-none").checked = true;
+ADDONS.forEach(a => pickRow($("pickAdd"), "checkbox", "add", a.id, a.name,
+  fmt(a.price) + (a.monthly ? " / شهر" : ""),
+  a.qty ? `<input class="qty num" type="number" min="1" max="50" value="1" id="qty-${a.id}" aria-label="العدد">` : ""));
+
+function state(){
+  const siteId = document.querySelector('input[name="site"]:checked').value;
+  const site = SITES.find(s => s.id === siteId);
+  const isPro = siteId === "s3";
+  ["a3","a4"].forEach(id => {
+    const row = $("row-" + id), inp = $("in-" + id);
+    row.classList.toggle("off", isPro);
+    inp.disabled = isPro;
+    if (isPro) inp.checked = false;
+  });
+  const adds = ADDONS.filter(a => $("in-" + a.id).checked).map(a => {
+    const q = a.qty ? Math.max(1, parseInt($("qty-" + a.id).value || "1", 10)) : 1;
+    return {...a, q};
+  });
+  return {site, adds};
+}
+function render(){
+  const {site, adds} = state();
+  let once = 0, month = 0, year = 0;
+  const lines = [];
+  if (site){ once += site.price; year += SITE_RENEW; lines.push([site.name, site.price]); }
+  adds.forEach(a => {
+    const t = a.price * a.q;
+    if (a.monthly){ month += t; lines.push([a.name + " / شهر", t]); }
+    else { once += t; lines.push([a.name + (a.q > 1 ? " × " + a.q : ""), t]); }
+  });
+  $("lines").innerHTML = lines.length
+    ? lines.map(l => `<div><span>${l[0]}</span><span>${fmt(l[1])}</span></div>`).join("")
+    : '<div class="empty">لم تختر شيئًا بعد. اختر باقة أو إضافة.</div>';
+  $("total").textContent = fmt(once);
+  $("monthly").textContent = fmt(month);
+  $("yearly").textContent = fmt(year);
+  $("deposit").textContent = fmt(Math.round(once / 2));
+  const text = lines.length
+    ? "السلام عليكم أمجاد، أبغى عرض سعر لهذي الطلبات:\n" +
+      lines.map(l => "- " + l[0] + ": " + fmt(l[1])).join("\n") +
+      "\nالمبلغ مرة واحدة: " + fmt(once) +
+      (month ? "\nشهريًا: " + fmt(month) : "") +
+      (year ? "\nالتجديد السنوي: " + fmt(year) : "")
+    : "السلام عليكم أمجاد، أبغى أستفسر عن تصميم موقع.";
+  window.__quote = text;
+  $("waBtn").href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(text);
+}
+const builder = document.querySelector(".builder");
+builder.addEventListener("input", render);
+builder.addEventListener("change", render);
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-add]");
+  if (!b) return;
+  $("in-" + b.dataset.add).checked = true;
+  render();
+  $("toast").textContent = "أُضيفت الباقة لعرضك.";
+  $("quote").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+});
+$("copyBtn").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(window.__quote); $("toast").textContent = "نُسخ نص العرض. الصقه في أي محادثة."; }
+  catch { $("toast").textContent = "تعذر النسخ تلقائيًا. حدد النص من الملخص وانسخه."; }
+});
+
+const waGeneral = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("السلام عليكم أمجاد، أبغى أستفسر عن تصميم موقع.");
+document.querySelectorAll(".wa-link").forEach(a => a.href = waGeneral);
+const shown = "+" + WHATSAPP;
+$("waNote").textContent = "رقم واتساب: " + shown;
+$("footContact").innerHTML = `واتساب: <a href="${waGeneral}" class="num">${shown}</a>`;
+
+render();
+</script>
+</body>
+</html>
